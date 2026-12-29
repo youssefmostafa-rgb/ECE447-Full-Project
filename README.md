@@ -43,6 +43,8 @@ S is the five-stage baseline. A issues and completes in order. B issues in order
 
 Run `python3 scripts/check_fp.py` under Linux with Icarus to compare 8,192 finite arithmetic operations against exact integer arithmetic. In the full package run `python3 scripts/check_browser.py` to compare the saved online logs with the benchmark counters and traces. Use `python3 scripts/online_suite.py --verify` for the five complete regression logs. Both checks use saved evidence offline.
 
+For M2/M4, the [issue and completion audit](docs/Issue-Audit.md) measures issue-slot usage, speculative work and completion overtakes, and validates the saved trace counters without requiring Python, WSL or a simulator. Run `./scripts/analyze_issue.ps1` in PowerShell, or `./scripts/analyze_issue.ps1 -Program D11 -Mode B -Timeline` for a focused demonstration. Run `./scripts/test_issue_audit.ps1` for the auditor's positive and negative tests.
+
 ## Submission and academic integrity
 
 The full package contains scripts/publication.py and scripts/slides.py to rebuild the report and presentation on Windows with Calibri, Cambria, ReportLab, Pillow and python-pptx. Update team.csv only with verified details. Page 21 lists assigned responsibilities. The Git history identifies AI-generated work. Team members must review, understand, test and document their own contributions. Preserve the repository history separately. See docs/Review.md for the demo and verification checklist.
