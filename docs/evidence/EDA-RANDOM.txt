@@ -1,0 +1,20 @@
+[2026-12-29 18:04:35 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+ECE447  |  RANDOM  |  full regression
+Checks: PC, destination, value, address, 304 final words and 12 counters
+Case         S      A      B      C    commits    configurations
+R00 PASS     58     52     52     46       50          4
+R01 PASS     62     44     44     36       54          4
+R02 PASS     71     61     61     49       55          4
+R03 PASS     60     57     57     43       51          4
+R04 PASS     61     48     47     39       47          4
+R05 PASS     72     56     54     41       52          4
+R06 PASS     68     55     53     44       55          4
+R07 PASS     67     50     49     39       50          4
+R08 PASS     67     50     50     37       54          4
+R09 PASS     79     63     63     50       56          4
+R10 PASS     58     37     37     34       48          4
+R11 PASS     62     49     49     34       48          4
+RANDOM PASS   48 configurations   |   all checks matched
+testbench.sv:202: $finish called at 432382000 (1ps)
+Done
+

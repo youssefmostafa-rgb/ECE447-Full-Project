@@ -1,0 +1,9 @@
+older,younger,hazard,register
+1,2,RAW,R5
+2,3,RAW,R7
+2,4,WAW,R7
+3,4,WAR,R7
+5,6,RAW,R11
+4,7,RAW,R7
+6,7,RAW,R12
+3,8,WAR,R0

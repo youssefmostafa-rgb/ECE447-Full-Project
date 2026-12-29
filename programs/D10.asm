@@ -1,0 +1,5 @@
+ADDI r1 r0 37
+STORE r1 r0 16
+LOAD r2 r0 16
+ADD r3 r2 r1
+HALT

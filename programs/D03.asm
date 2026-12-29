@@ -1,0 +1,5 @@
+.mem 0 25
+LOAD r5 r0 0
+ADD r6 r5 r5
+STORE r6 r0 4
+HALT

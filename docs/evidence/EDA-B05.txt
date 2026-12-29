@@ -1,0 +1,22 @@
+[2026-12-29 17:44:58 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+ECE447   |   B05   |   Two-way unrolled loop, 64 words
+VCD info: dumpfile dump.vcd opened for output.
+Policy C   |  final eight cycles, instruction IDs  (0 = idle)
+Cycle      Issue     Complete    Commit    Flush
+ 346       281 282       280  0       0  0       0
+ 347       286  0       282  0      280  0       0
+ 348       283 284       281 286       0  0       0
+ 349       285 287       283 284      281 282       0
+ 350       288  0       285 287      283 284       0
+ 351        0  0       288  0      285  0       0
+ 352        0  0        0  0      286 287       0
+ 353        0  0        0  0      288  0       0
+ 
+Scalar    PASS   323 cycles   257 commits
+Mode A    PASS   385 cycles   257 commits
+Mode B    PASS   385 cycles   257 commits
+Mode C    PASS   353 cycles   257 commits
+B05 PASS   All PCs, 48 registers and 256 memory words match.
+testbench.sv:524: $finish called at 3864410 (1ps)
+Done
+

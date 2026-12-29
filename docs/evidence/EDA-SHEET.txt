@@ -1,0 +1,13 @@
+[2026-12-29 18:03:42 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+ECE447  |  SHEET  |  full regression
+Checks: PC, destination, value, address, 304 final words and 12 counters
+Case         S      A      B      C    commits    configurations
+B01 PASS     17     12     12     12       13          6
+          C window 4 / 16    12 / 12 cycles
+B02 PASS     13     11     11     10        9          10
+          C window 4 / 16    10 / 10 cycles
+          Rename off / on    2-wide 10 / 10    4-wide 9 / 8
+SHEET PASS   16 configurations   |   all checks matched
+testbench.sv:67: $finish called at 137534000 (1ps)
+Done
+

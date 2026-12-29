@@ -1,0 +1,12 @@
+build/
+__pycache__/
+*.pyc
+*.wdb
+*.jou
+*.log
+.Xil/
+xsim.dir/
+*.vvp
+*.vcd
+!results/waves/*.vcd
+*.zip

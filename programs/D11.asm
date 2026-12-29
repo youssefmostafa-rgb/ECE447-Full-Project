@@ -1,0 +1,8 @@
+.reg f1 0x40000000
+.reg f2 0x40400000
+FMUL f3 f1 f2
+ADDI r2 r0 17
+FADD f4 f3 f1
+ADDI r3 r0 14
+ADD r4 r2 r3
+HALT

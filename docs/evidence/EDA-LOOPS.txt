@@ -1,0 +1,16 @@
+[2026-12-29 18:04:21 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+ECE447  |  LOOPS  |  full regression
+Checks: PC, destination, value, address, 304 final words and 12 counters
+Case         S      A      B      C    commits    configurations
+B03 PASS    106    109    109    105       77          6
+          C window 4 / 16    105 / 105 cycles
+B04 PASS    515    641    641    577      321          6
+          C window 4 / 16    577 / 577 cycles
+B05 PASS    323    385    385    353      257          6
+          C window 4 / 16    353 / 353 cycles
+B06 PASS    259    289    289    289      225          6
+          C window 4 / 16    289 / 289 cycles
+LOOPS PASS   24 configurations   |   all checks matched
+testbench.sv:154: $finish called at 283846000 (1ps)
+Done
+

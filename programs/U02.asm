@@ -1,0 +1,23 @@
+.reg r1 8
+.reg r2 1
+ADD r3 r1 r2
+ADD r4 r3 r1
+ADD r5 r3 r4
+ADD r6 r4 r5
+ADD r7 r6 r5
+ADD r8 r7 r6
+ADD r9 r8 r7
+ADD r10 r9 r8
+ADD r11 r10 r9
+ADD r12 r11 r10
+ADD r13 r12 r11
+ADD r14 r13 r12
+ADD r15 r14 r13
+ADD r16 r15 r14
+ADD r17 r16 r15
+ADD r18 r17 r16
+ADD r19 r18 r17
+ADD r20 r19 r18
+ADD r21 r20 r19
+STORE r21 r0 0
+HALT

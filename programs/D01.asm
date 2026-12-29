@@ -1,0 +1,4 @@
+ADDI r1 r0 7
+ADDI r2 r0 9
+ADD r3 r1 r2
+HALT

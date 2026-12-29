@@ -1,0 +1,24 @@
+[2026-12-29 17:40:11 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+ECE447   |   B02   |   Register renaming and false dependencies
+VCD info: dumpfile dump.vcd opened for output.
+Policy C   |  instruction IDs  (0 = idle)
+Cycle      Issue     Complete    Commit    Flush
+   1        0  0        0  0       0  0       0
+   2        0  0        0  0       0  0       0
+   3        1  0        0  0       0  0       0
+   4        2  4        1  0       0  0       0
+   5        3  5        2  4       1  0       0
+   6        6  8        3  5       2  0       0
+   7        7  9        6  8       3  4       0
+   8        0  0        7  9       5  6       0
+   9        0  0        0  0       7  8       0
+  10        0  0        0  0       9  0       0
+ 
+Scalar    PASS   13 cycles    9 commits
+Mode A    PASS   11 cycles    9 commits
+Mode B    PASS   11 cycles    9 commits
+Mode C    PASS   10 cycles    9 commits
+B02 PASS   All PCs, 48 registers and 256 memory words match.
+testbench.sv:154: $finish called at 144410 (1ps)
+Done
+

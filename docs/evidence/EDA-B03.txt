@@ -1,0 +1,22 @@
+[2026-12-29 17:44:37 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+ECE447   |   B03   |   Bubble-sort inner pass
+VCD info: dumpfile dump.vcd opened for output.
+Policy C   |  final eight cycles, instruction IDs  (0 = idle)
+Cycle      Issue     Complete    Commit    Flush
+  98       101 103       100 106       0  0       0
+  99       105 107       101 103      100  0       0
+ 100       108 109       105 107      101 102       0
+ 101       110  0       108 109      103  0       0
+ 102        0  0       110  0      104 105       0
+ 103        0  0        0  0      106 107       0
+ 104        0  0        0  0      108 109       0
+ 105        0  0        0  0      110  0       0
+ 
+Scalar    PASS   106 cycles   77 commits
+Mode A    PASS   109 cycles   77 commits
+Mode B    PASS   109 cycles   77 commits
+Mode C    PASS   105 cycles   77 commits
+B03 PASS   All PCs, 48 registers and 256 memory words match.
+testbench.sv:235: $finish called at 1104410 (1ps)
+Done
+
